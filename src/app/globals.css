@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+:root {
+  --font-heading: var(--font-ubuntu);
+  --font-sans: var(--font-ubuntu);
+}
